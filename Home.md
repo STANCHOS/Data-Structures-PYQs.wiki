@@ -2,7 +2,7 @@ Welcome to the Data-Structures-PYQs wiki!
 
 This is a repo for all the resources and PYQs that came in CS104n ( Data Structures ) of 2nd Semester CSE , DTU. 
 
-All the code will be in C++ only as per our course instructor had the benefit of using this language for future. Some may have been or will be taught in C or Python but the approach remains same.
+All the code will be in C++ only as per our course instructor had the benefit of using this language for future. Some may have been or will be taught in C or Python but the approach remains same. ( Covers till Even End Semester of 2025 and of Tech and Circuital Branches )
 
 It also may cover some questions of other branches but they are more the same also in our course too so don't worry.
 
@@ -93,6 +93,6 @@ Lowercase and Uppercase check ( Only for CSE )
 
 Do Time complexity and remember for few search sort methods as they come in Non CSE papers. 
 
-There is a big difference in terms of how much code based questions come in CSE and other branches ( EE, ECE, SE, IT , MNC ; Not counting BT and others as for cse these branches papers came on freesources ). Only for CSE is mostly code based and for linked list and arrays - just do it till mid sem and then forget them as its not worth doing. End Sem is filled with after mid sem topics and that is mostly theoretical. Stack and queues code and theory still relevant. Only for CSE post mid sem after rare problems and Not for CSE are theory based mostly. Graph algorithms, File management and Topological Sort had been deleted prior End semester.
+There is a big difference in terms of how much code based questions come in CSE and other branches ( EE, ECE, SE, IT , MNC ; Not counting BT and others as for CSE these branches papers came on freesources ). Only for CSE is mostly code based and for linked list and arrays - just do it till mid sem and then forget them as its not worth doing. End Sem is filled with after mid sem topics and that is mostly theoretical. Stack and queues code and theory still relevant. Only for CSE post mid sem after rare problems and Not for CSE are theory based mostly. Graph algorithms, File management and Topological Sort had been deleted prior our End semester.
 
 Happy Learning !
